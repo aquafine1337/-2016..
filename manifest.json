@@ -1,0 +1,20 @@
+{
+  "name": "#aquafine",
+  "short_name": "aquafine",
+  "description": "aquafine music player",
+  "start_url": "./aquafine_work.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#a050ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23000'/><circle cx='256' cy='256' r='240' fill='%23a050ff' opacity='0.15'/><circle cx='256' cy='256' r='240' fill='none' stroke='%23a050ff' stroke-width='8'/><polygon points='200,150 380,256 200,362' fill='%23a050ff'/></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "lang": "ru"
+}
